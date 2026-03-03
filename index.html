@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Verificación</title>
+
+<style>
+body{
+margin:0;
+background:black;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+text-align:center;
+}
+
+#msg{
+font-size:40px;
+}
+
+.final{
+font-size:65px;
+color:red;
+animation:shake 0.3s infinite;
+}
+
+@keyframes shake{
+0%{transform:translate(2px,2px);}
+50%{transform:translate(-2px,-2px);}
+100%{transform:translate(2px,-2px);}
+}
+</style>
+</head>
+
+<body>
+
+<div id="msg">🔒 Verificando seguridad...</div>
+
+<script>
+setTimeout(()=>{
+document.body.innerHTML =
+'<div class="final">🚨 DEJA DE CAER EN LINKS FELISA POR DIOS 🚨</div>';
+},3000);
+</script>
+
+</body>
+</html>
